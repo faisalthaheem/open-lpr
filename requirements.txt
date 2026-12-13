@@ -1,4 +1,4 @@
-Django==5.2.14
+Django==5.2.20
 Pillow==12.3.0
 openai==3.22.1
 python-decouple==3.8
